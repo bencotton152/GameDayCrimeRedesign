@@ -284,6 +284,8 @@ def build_dashboard(sport_param):
             anchor="start", font=SERIF, fontSize=24, fontWeight="normal", color=INK,
             subtitleFont=SANS, subtitleFontSize=13.5, subtitleColor=MUTED, offset=18),
         padding={"left": 24, "right": 24, "top": 24, "bottom": 16},
+        # resize=True lets the chart grow when a sport with more visiting teams is picked
+        autosize=alt.AutoSizeParams(type="pad", resize=True),
         description="Interactive dashboard on crime near Denver sports venues on home game days.",
     )
     return style(layout)
@@ -313,4 +315,5 @@ def section_interactive(name, default="Football"):
     pick = alt.param(name="sport_pick", value=default,
                      bind=alt.binding_radio(options=SPORTS, name="Sport: "))
     return style(alt.vconcat(SECTIONS[name]).add_params(pick).properties(
-        padding={"left": 8, "right": 8, "top": 8, "bottom": 8}))
+        padding={"left": 8, "right": 8, "top": 8, "bottom": 8},
+        autosize=alt.AutoSizeParams(type="pad", resize=True)))
