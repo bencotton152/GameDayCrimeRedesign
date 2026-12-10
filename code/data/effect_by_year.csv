@@ -1,0 +1,16 @@
+sport,year,diff,games
+Basketball,2021,-0.98,54
+Basketball,2022,-0.09,45
+Basketball,2023,0.55,52
+Basketball,2024,0.86,46
+Basketball,2025,0.26,49
+Football,2021,4.16,9
+Football,2022,2.31,8
+Football,2023,2.9,10
+Football,2024,4.08,7
+Football,2025,3.0,9
+Hockey,2021,0.56,52
+Hockey,2022,0.14,55
+Hockey,2023,0.95,46
+Hockey,2024,-1.08,45
+Hockey,2025,0.77,45

@@ -1,0 +1,4 @@
+sport,venue,games,game_avg,base_avg,diff,lo,hi,pct,share_higher
+Basketball,Ball Arena,246,18.43,18.34,0.09,-0.69,0.88,0.52,47.15
+Football,Empower Field at Mile High,43,10.42,7.15,3.26,1.83,4.81,45.64,74.42
+Hockey,Ball Arena,243,18.78,18.51,0.27,-0.43,0.99,1.47,53.5

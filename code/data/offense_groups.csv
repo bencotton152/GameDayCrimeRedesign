@@ -1,0 +1,22 @@
+grp,game,base,sport,diff
+Assault,1.372,0.657,Football,0.716
+Burglary,0.558,0.576,Football,-0.018
+Drugs and alcohol,0.233,0.273,Football,-0.04
+Other offenses,1.93,1.162,Football,0.769
+Other theft,1.791,1.364,Football,0.427
+Public disorder and mischief,1.419,1.222,Football,0.196
+Vehicle theft and break-ins,3.116,2.202,Football,0.914
+Assault,1.979,2.139,Hockey,-0.16
+Burglary,0.971,0.859,Hockey,0.112
+Drugs and alcohol,1.498,1.625,Hockey,-0.127
+Other offenses,3.564,3.737,Hockey,-0.174
+Other theft,3.551,3.538,Hockey,0.013
+Public disorder and mischief,2.687,2.709,Hockey,-0.022
+Vehicle theft and break-ins,4.527,4.052,Hockey,0.475
+Assault,2.159,2.228,Basketball,-0.07
+Burglary,0.797,0.837,Basketball,-0.041
+Drugs and alcohol,1.622,1.562,Basketball,0.06
+Other offenses,3.549,3.851,Basketball,-0.302
+Other theft,3.402,3.484,Basketball,-0.082
+Public disorder and mischief,2.679,2.8,Basketball,-0.121
+Vehicle theft and break-ins,4.224,3.885,Basketball,0.339

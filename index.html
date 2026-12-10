@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Day Crime in Denver, Redesigned</title>
+<meta name="description" content="Ben Cotton's final individual redesign for INFO 4602: rebuilding a Tableau dashboard about crime near Denver's stadiums on game days as an interactive Altair dashboard.">
+<meta name="claude:search" content="A long-form article page in the style of a Medium post: a student critique and redesign of a dashboard about crime near Denver stadiums on game days. It embeds live interactive Altair charts with sport buttons and an annotated image of the original dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/article.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="name" href="#top">Game Day Crime, Redesigned</a>
+  <nav>
+    <a href="#critique">Critique</a>
+    <a href="#redesign">Redesign</a>
+    <a href="#takeaways">Takeaways</a>
+    <a href="dashboard.html">Full dashboard</a>
+  </nav>
+</header>
+<div class="progress"></div>
+
+<article id="top">
+
+<h1>Game Day Crime in Denver, Redesigned</h1>
+<p class="dek">Taking our group's Tableau dashboard apart and rebuilding it in Altair</p>
+
+<div class="byline">
+  <div class="avatar" aria-hidden="true">BC</div>
+  <div>
+    <div class="who">Ben Cotton</div>
+    <div>INFO 4602 Final Individual Redesign · 12 min read · Dec 11, 2026</div>
+  </div>
+</div>
+<div class="actions">
+  <a href="dashboard.html">Open the full dashboard</a>
+  <a href="code/Game_Day_Crime_Redesign.ipynb">Altair notebook</a>
+  <a href="#sources">Sources</a>
+</div>
+
+<!-- ============ ORIGINAL PROJECT ============ -->
+<h2>The original project</h2>
+
+<p>For our Data &amp; Place project, my group (Cody Coressel, Aaron Couhault, Jackson Martin and I) asked a simple question: when the Broncos, Nuggets or Avalanche play at home, does crime go up near the venue? We joined five years of Denver Open Data crime reports (2021 to 2025) with 532 home games and built a static Tableau dashboard.</p>
+
+<p>Our goal was communicative, not deceptive. We wanted a Denver reader to come away knowing whether game days actually change anything, and where.</p>
+
+<p>The dashboard had four parts. Two heat maps compared crime on game days and non-game days. A bar chart compared each sport's game days to "typical" days. A ranked bar chart listed the top 3 and bottom 3 visiting teams in each sport.</p>
+
+<figure class="wide">
+  <img src="img/original_dashboard.jpg" alt="The original Tableau dashboard: two orange heat maps of Denver side by side, a bar chart of game days versus typical days for football, hockey and basketball, and a ranked bar chart of visiting teams with numbered notes underneath." loading="lazy">
+  <figcaption>The original dashboard, October 2026. Click any image to see it full size.</figcaption>
+</figure>
+
+<!-- ============ CRITIQUE ============ -->
+<h2 id="critique">Critique of the original</h2>
+
+<p>The professor's feedback praised the question, the Sunday-to-Sunday comparison, and the consistent orange and gray. It also flagged the maps, the Coors Field problem, missing annotations, and the confusing top 3 versus bottom 3 chart. Looking at it again two months later, I think the problems go a bit deeper than that.</p>
+
+<figure class="wide">
+  <img src="img/original_annotated.jpg" alt="The original dashboard with seven numbered red boxes marking problems: the headline statistic, the two maps, the Coors Field callout, the sport bar chart, the visiting teams chart, the numbered notes and the small footer text." loading="lazy">
+  <figcaption>The numbers match the sections below.</figcaption>
+</figure>
+
+<h3>1. The headline answers a different question</h3>
+<p>The first thing a reader sees is "18%: the hot spots barely move." That number is the share of all Denver crime within a mile of any stadium. It is true, but it is a non-finding, and it isn't what the dashboard is about. The most important text on the page should carry the main finding, and ours carried a side note.</p>
+
+<h3>2. The maps can't show change</h3>
+<p>Each heat map was shaded on its own color scale. We did this on purpose, because there are far more non-game days than game days and one shared scale washed the game-day map out. The cost is that the two maps can only show <em>where</em> crime is, not <em>how much</em> it changed. Two small multiples on different scales break the main rule of small multiples, which is that the panels have to be comparable.</p>
+<p>It also runs into Schwabish's question, which we quoted ourselves: is the map showing crime or just showing where people are? Both maps light up downtown and Colfax, because that is where people are. Half the dashboard's space went to two pictures that look almost the same. In terms of expressiveness, the maps showed density well but could not express the one thing we were asking about, which is the difference.</p>
+
+<h3>3. Coors Field and the Five Points callout</h3>
+<p>Coors Field was marked and labeled even though the Rockies aren't in our data. Our one map annotation then explained a hot spot near Coors Field. That annotation is accurate, but it points the reader at a venue we didn't study. The data and the explanation didn't line up.</p>
+
+<h3>4. The bar chart hides the season and the uncertainty</h3>
+<p>Our "typical day" was every non-game day with the same weekday, from anywhere in the year. That fixed the weekday problem for football (38 of 43 games are on Sundays) but not the seasonal problem. NBA and NHL seasons run from October to April, and crime in Denver is lower in winter. So hockey and basketball game days were compared against a baseline full of summer days. That is why their orange bars came out slightly <em>lower</em> than gray. The professor noticed this and suggested annotating it. When I looked into it, it turned out to be a seasonal artifact rather than a finding.</p>
+<p>The bars also had no uncertainty at all. A difference of 18.8 versus 19.5 looks like something, and nothing on the chart tells you it is noise.</p>
+
+<h3>5. Ranking noise and calling it "who brings crime"</h3>
+<p>"Which visiting teams bring the most crime?" was our title. Lisnic and colleagues found that drawing causal conclusions from correlations is one of the most common ways people get misled by charts, and our title invited exactly that reading. The ranking itself was built on averages of 2 to 6 games per team. Showing the game count next to each name was a good instinct, but sorting by the average still presents the noise as a ranking.</p>
+<p>We also switched to blue for top 3 here, after using orange for "game day" everywhere else, so the same dashboard had two highlight colors with different meanings.</p>
+
+<h3>6. Numbered badges make readers hunt</h3>
+<p>The three takeaways sat in a row under the team chart, linked to bars with small numbered circles. Readers had to bounce between the badge and the note, which is the opposite of direct annotation. Note 1 also talks about the Chiefs, who aren't on the chart.</p>
+
+<h3>7. Small text, static only, no accessibility</h3>
+<p>Most axis labels and the footer were around 9px gray text. There was no alt text. Nothing could be filtered, so a reader interested in hockey had to read past football to find it. And because it was a single static image, there was no way to get more detail on demand.</p>
+
+<!-- ============ ANALYSIS ============ -->
+<h2 id="analysis">What I changed in the analysis</h2>
+
+<p>Before touching any chart, I changed the comparison. All of the redesign's numbers come from this.</p>
+<ul>
+  <li><strong>Matched days.</strong> Each game is now compared with the non-game days that fall on the same weekday within four weeks of it (about five days per game). "Non-game" means none of the three teams played at home. This controls for weekday and season at the same time.</li>
+  <li><strong>Uncertainty.</strong> Each sport's average difference gets a bootstrap 95% interval (4,000 resamples of the 43, 243 or 246 games).</li>
+  <li><strong>Timing.</strong> Using the time each offense was first reported, I compared crime hour by hour from 6 hours before the start time to 6 hours after, against the same clock hours on the matched days.</li>
+  <li><strong>Type.</strong> I grouped offense categories into seven groups to see what kind of crime changes.</li>
+  <li><strong>Place.</strong> I cut the area around the venues into quarter-mile cells and computed game-day average minus matched-day average for every cell, on one shared scale.</li>
+</ul>
+
+<p>Two things changed once I did this:</p>
+<ul>
+  <li>Football's effect held up and got a little bigger: <strong>10.4 versus 7.2 crimes within a mile of Empower Field, about +3.3 a day (+46%), with a 95% interval of +1.8 to +4.8.</strong> It shows up in every year from 2021 to 2025, and 74% of Broncos home games beat their own matched days.</li>
+  <li>Hockey (+0.3, interval −0.4 to +1.0) and basketball (+0.1, interval −0.7 to +0.9) now sit right on zero. The "slightly lower" result disappears once the season is accounted for.</li>
+</ul>
+
+<!-- ============ REDESIGN ============ -->
+<h2 id="redesign">The redesign</h2>
+
+<p>The new version is a single Altair dashboard with five linked views and one control: a set of buttons that switches every view between football, hockey and basketball. The title is now the finding: <em>Broncos games bring more crime to the stadium. Nuggets and Avalanche games don't.</em></p>
+
+<figure class="wide">
+  <div class="chart center" data-spec="charts/dashboard.json" role="figure" aria-label="The full redesigned dashboard with sport buttons that switch all five charts."><div class="loading">Loading the dashboard…</div></div>
+  <figcaption>The full redesign. It's live: use the sport buttons, and hover over anything for exact numbers. It is also on its <a href="dashboard.html">own page</a>.</figcaption>
+</figure>
+
+<p>I kept orange from the original but gave it one meaning across the whole dashboard: <strong>more crime than usual</strong>. Blue now means the matched non-game day, or less crime than usual. Gray is context. The sections below show each view on its own, each with its own buttons.</p>
+
+<h3>Only football changes the count</h3>
+
+<figure>
+  <div class="chart" data-spec="charts/effect.json" role="figure" aria-label="Dot plot of extra crimes per game day by sport with 95 percent intervals. Football is about plus 3.3; hockey and basketball are near zero."><div class="loading">Loading chart…</div></div>
+</figure>
+
+<p>The paired bars became a dot plot. Each sport gets one dot (the average difference from matched days), a line (the 95% interval) and five faint ticks (one per year). Zero is a dark reference line.</p>
+<ul>
+  <li>The question is "how different are game days?" so the chart now encodes the difference directly. The old bars made readers compare two lengths and do the subtraction in their head.</li>
+  <li>Position on a common scale is the most accurate channel we covered, and the interval shows whether a difference is real. Football's line is far from zero, and the other two cross it.</li>
+  <li>The year ticks show that football's effect is steady, not driven by one season.</li>
+</ul>
+
+<h3>When it happens</h3>
+
+<figure>
+  <div class="chart" data-spec="charts/hours.json" role="figure" aria-label="Line chart of crimes per hour around the start time, game days against matched days. For football the game-day line rises from 2 hours before kickoff and peaks 3 to 4 hours after."><div class="loading">Loading chart…</div></div>
+  <figcaption>Switch to Hockey to see the two lines sit on top of each other.</figcaption>
+</figure>
+
+<p>This view is new. It plots crimes per hour around the start time, game days in solid orange and matched days in dashed blue. For football, the gap opens about 2 hours before kickoff and is widest 3 to 4 hours after, when fans leave. For hockey and basketball the two lines sit on top of each other.</p>
+<ul>
+  <li>This adds depth. The original could say "more crime on Broncos days," but not when it happens, and the timing is what makes the stadium explanation believable.</li>
+  <li>Solid versus dashed lines mean the two series can be told apart without color.</li>
+</ul>
+
+<h3>Where it happens</h3>
+
+<figure>
+  <div class="chart" data-spec="charts/map.json" role="figure" aria-label="Grid map of downtown Denver colored by the change in crime on game days. For football one cell at Empower Field is strongly orange; the rest is near neutral."><div class="loading">Loading chart…</div></div>
+  <figcaption>Hover a cell for its game-day and matched-day averages.</figcaption>
+</figure>
+
+<p>The two heat maps became one difference map, which is what the professor suggested and what we listed as a weakness ourselves. Each quarter-mile cell is colored by game-day average minus matched-day average on a diverging orange–blue scale centered on zero. A dashed ring marks one mile around the selected venue, and a few neighborhood names give orientation.</p>
+<ul>
+  <li>A diverging scale is right here because the data has a meaningful midpoint (no change), which is exactly the case Schwabish describes.</li>
+  <li>Every sport uses the same scale, so the hockey and basketball maps look pale because nothing changed, not because of a rescale.</li>
+  <li>The map now tells us something the old ones couldn't. <strong>About +1.9 of football's +3.3 extra crimes a day fall in the single cell that holds Empower Field and its lots.</strong> The rest of the map is close to neutral. The effect is at the stadium, not spilling into Sun Valley or Jefferson Park.</li>
+  <li>Coors Field still appears because readers will look for it, but the label now says the Rockies aren't in the data.</li>
+  <li>I dropped the street basemap. The cells, ring and neighborhood labels give enough orientation, and the map's whole job is to show the difference.</li>
+</ul>
+
+<h3>What kind of crime</h3>
+
+<figure>
+  <div class="chart" data-spec="charts/offenses.json" role="figure" aria-label="Bar chart of the change in each offense group on game days. For football, vehicle theft and break-ins, other offenses and assault rise most."><div class="loading">Loading chart…</div></div>
+</figure>
+
+<p>Another new view. For football, the largest increases are vehicle theft and break-ins (+0.9 a day), other offenses (+0.8, mostly public-order citations) and assault (+0.7, mostly simple assault). Drugs and burglary don't change. Bars are sorted by size and colored by direction, using the same orange and blue as the map.</p>
+
+<h3>Visiting teams: the noise is bigger than the gaps</h3>
+
+<figure class="wide">
+  <div class="chart center" data-spec="charts/teams.json" role="figure" aria-label="Strip plot of every home game by visiting team. Each team's games are widely scattered on both sides of zero, so no visiting team stands out."><div class="loading">Loading chart…</div></div>
+  <figcaption>Opens on hockey, which has the most teams. Hover a row to highlight that team's games.</figcaption>
+</figure>
+
+<p>I removed the top 3 and bottom 3 ranking. Now every game is a dot, and each team's average is a black tick. Hovering a row highlights that team's games, and the tooltip gives the date and counts.</p>
+<ul>
+  <li>The chart shows variance instead of hiding it. Games against the same opponent spread about 5 to 6 crimes apart, while the averages differ by only about 2. That is visible at a glance, so the chart supports its title honestly: no visiting team stands out.</li>
+  <li>The old causal title is gone, and the annotation is now part of the title itself, which fixes the badge hunting.</li>
+  <li>Switching sports with the buttons solves the long-list problem: you see one sport's teams at a time.</li>
+</ul>
+
+<h3>Styling and accessibility</h3>
+<ul>
+  <li><strong>Titles state findings.</strong> Each view's title is its takeaway, and the subtitle says how to read it.</li>
+  <li><strong>A plainer type system.</strong> Georgia for titles and Helvetica for everything else, no all-caps kickers, and no giant hero number. The professor noted the original had a default AI styling look, and I wanted this version to look like a newspaper graphic.</li>
+  <li><strong>Color is never the only cue.</strong> Lines differ by dash pattern, every value can be read from a label or tooltip, and orange/blue is a pair that stays distinct for the common types of color blindness.</li>
+  <li><strong>Bigger text.</strong> Nothing in the charts is smaller than 11px, and axis titles are darker than before.</li>
+  <li><strong>Screen readers.</strong> Each view has a written description built into the chart (Vega-Lite's <code>description</code> property), every image on this page has alt text, and the sport buttons are standard radio buttons, so they work with a keyboard.</li>
+  <li><strong>Honest footer.</strong> It keeps the "reported crime, not all crime" caveat and the "associations, not proof" line from our original.</li>
+</ul>
+
+<hr class="dots">
+
+<!-- ============ TAKEAWAYS ============ -->
+<h2 id="takeaways">Three big takeaways</h2>
+
+<p><strong>1. Choose the comparison before you choose the chart.</strong> Every chart in our original was fine as a chart. The weak spot was the baseline. Comparing winter hockey games to a year-round average made hockey look safer than normal, and no amount of styling would have fixed that. In the redesign the single most important change isn't visible at all: matching every game to nearby days on the same weekday. That one decision removed a fake finding, sharpened the real one, and decided the encodings. Once the question was "how different is a game day from its matched days?", a difference dot plot and a difference map were the obvious forms.</p>
+
+<p><strong>2. Show the uncertainty, then let it change what you say.</strong> Our original showed sample sizes in the team labels but still ranked the teams, so the chart said one thing and the label quietly said another. In the redesign the intervals on the sport chart and the per-game dots on the team chart are central. They also changed my claims. I can say with confidence that Broncos games add about three crimes a day near Empower Field. I can't say that the Nets "bring" crime, and the chart now says so in its title. Being upfront about noise made the dashboard more trustworthy, not weaker.</p>
+
+<p><strong>3. One mark, one meaning, one scale.</strong> Readers learn a color or a scale once and then apply it everywhere. In the original, orange meant "game day" in one chart while blue meant "top 3" in another, and each map had its own color scale. In the redesign orange always means more crime than usual, blue always means the matched day or less than usual, every map shares one scale, and every view responds to the same sport buttons. That consistency is what lets five views read as one argument instead of five separate charts.</p>
+
+<!-- ============ SOURCES ============ -->
+<h2 id="sources">Sources</h2>
+<ol>
+  <li>City and County of Denver. Crime offenses, 2021 to 2025. Denver Open Data Catalog.</li>
+  <li>Schwabish, Jonathan. <em>Better Data Visualizations</em>, ch. 7 "Geospatial." Columbia University Press, 2021.</li>
+  <li>INFO 4602 lectures: "Mapping Geospatial Data," "Glow Up Your Graph," interaction and accessibility lectures, Fall 2026.</li>
+  <li>Lisnic, Maxim, et al. "How People Actually Lie With Charts." 2023.</li>
+  <li>Mackinlay, Jock. "Automating the Design of Graphical Presentations of Relational Information." <em>ACM Transactions on Graphics</em>, 1986.</li>
+  <li>Cleveland, William, and Robert McGill. "Graphical Perception." <em>Journal of the American Statistical Association</em>, 1984.</li>
+  <li>Coressel, Cotton, Couhault and Martin. <a href="https://medium.com/@coco4332/game-day-crime-in-denver-8f960eaacdc4">Game Day Crime in Denver</a>, the original design document. Medium, 2026.</li>
+</ol>
+
+<p class="note">Code and data: the <a href="code/Game_Day_Crime_Redesign.ipynb">Altair notebook</a>, the chart code (<a href="code/charts.py">charts.py</a>), the analysis (<a href="code/pipeline.py">pipeline.py</a>) and the tidy data files (<code>code/data/</code>) are all in <a href="https://github.com/bencotton152/GameDayCrimeRedesign">this site's repository</a>. Reported crime only; these are associations, not proof that games cause crime.</p>
+
+</article>
+
+<footer>
+  <div class="inner">Game Day Crime in Denver, Redesigned · Ben Cotton · INFO 4602, University of Colorado Boulder, Fall 2026</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/vega@5.30.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@6.26.0"></script>
+<script src="js/article.js"></script>
+</body>
+</html>

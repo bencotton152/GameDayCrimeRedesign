@@ -1,0 +1,533 @@
+sport,opponent,date,year,game,baseline,diff,games
+Football,Las Vegas Raiders,2021-01-03,2021,8,6.5,1.5,6
+Football,New York Jets,2021-09-26,2021,6,6.5,-0.5,3
+Football,Baltimore Ravens,2021-10-03,2021,14,6.8,7.2,1
+Football,Las Vegas Raiders,2021-10-17,2021,15,4.0,11.0,6
+Football,Washington,2021-10-31,2021,13,4.75,8.25,1
+Football,Philadelphia Eagles,2021-11-14,2021,7,4.5,2.5,1
+Football,Los Angeles Chargers,2021-11-28,2021,4,4.0,0.0,4
+Football,Detroit Lions,2021-12-12,2021,9,5.25,3.75,1
+Football,Cincinnati Bengals,2021-12-19,2021,9,5.25,3.75,2
+Football,Kansas City Chiefs,2022-01-08,2022,13,9.0,4.0,5
+Football,Houston Texans,2022-09-18,2022,10,7.14,2.86,1
+Football,San Francisco 49ers,2022-09-25,2022,9,7.17,1.83,1
+Football,Indianapolis Colts,2022-10-06,2022,10,9.75,0.25,2
+Football,New York Jets,2022-10-23,2022,13,8.5,4.5,3
+Football,Las Vegas Raiders,2022-11-20,2022,12,8.8,3.2,6
+Football,Kansas City Chiefs,2022-12-11,2022,15,8.67,6.33,5
+Football,Arizona Cardinals,2022-12-18,2022,4,8.5,-4.5,1
+Football,Los Angeles Chargers,2023-01-08,2023,6,6.5,-0.5,4
+Football,Las Vegas Raiders,2023-09-10,2023,29,7.17,21.83,6
+Football,Washington Commanders,2023-09-17,2023,4,7.67,-3.67,1
+Football,New York Jets,2023-10-08,2023,11,8.0,3.0,3
+Football,Green Bay Packers,2023-10-22,2023,4,7.2,-3.2,2
+Football,Kansas City Chiefs,2023-10-29,2023,8,8.0,0.0,5
+Football,Minnesota Vikings,2023-11-19,2023,11,5.0,6.0,1
+Football,Cleveland Browns,2023-11-26,2023,9,5.0,4.0,2
+Football,New England Patriots,2023-12-24,2023,9,11.0,-2.0,1
+Football,Los Angeles Chargers,2023-12-31,2023,14,10.5,3.5,4
+Football,Pittsburgh Steelers,2024-09-15,2024,12,11.17,0.83,1
+Football,Las Vegas Raiders,2024-10-06,2024,6,10.4,-4.4,6
+Football,Los Angeles Chargers,2024-10-13,2024,21,11.0,10.0,4
+Football,Carolina Panthers,2024-10-27,2024,13,8.5,4.5,1
+Football,Atlanta Falcons,2024-11-17,2024,7,6.8,0.2,1
+Football,Cleveland Browns,2024-12-02,2024,16,5.0,11.0,2
+Football,Indianapolis Colts,2024-12-15,2024,11,4.6,6.4,2
+Football,Kansas City Chiefs,2025-01-05,2025,8,3.4,4.6,5
+Football,Tennessee Titans,2025-09-07,2025,17,6.38,10.62,1
+Football,Cincinnati Bengals,2025-09-29,2025,5,9.38,-4.38,2
+Football,New York Giants,2025-10-19,2025,8,6.83,1.17,1
+Football,Dallas Cowboys,2025-10-26,2025,10,7.5,2.5,1
+Football,Las Vegas Raiders,2025-11-06,2025,9,6.25,2.75,6
+Football,Kansas City Chiefs,2025-11-16,2025,8,6.8,1.2,5
+Football,Green Bay Packers,2025-12-14,2025,16,6.25,9.75,2
+Football,Jacksonville Jaguars,2025-12-21,2025,5,6.25,-1.25,1
+Hockey,St. Louis Blues,2021-01-13,2021,20,15.25,4.75,18
+Hockey,St. Louis Blues,2021-01-15,2021,24,16.75,7.25,18
+Hockey,San Jose Sharks,2021-01-26,2021,9,15.5,-6.5,11
+Hockey,San Jose Sharks,2021-01-28,2021,19,17.5,1.5,11
+Hockey,Minnesota Wild,2021-02-02,2021,17,15.0,2.0,12
+Hockey,Minnesota Wild,2021-02-04,2021,16,16.67,-0.67,12
+Hockey,Arizona Coyotes,2021-02-09,2021,17,14.75,2.25,12
+Hockey,Arizona Coyotes,2021-02-11,2021,25,19.5,5.5,12
+Hockey,Vegas Golden Knights,2021-02-22,2021,20,17.0,3.0,12
+Hockey,Minnesota Wild,2021-02-24,2021,23,19.4,3.6,12
+Hockey,Anaheim Ducks,2021-03-05,2021,14,21.25,-7.25,11
+Hockey,Anaheim Ducks,2021-03-06,2021,19,19.5,-0.5,11
+Hockey,Arizona Coyotes,2021-03-08,2021,20,16.0,4.0,12
+Hockey,Arizona Coyotes,2021-03-10,2021,19,21.0,-2.0,12
+Hockey,Los Angeles Kings,2021-03-12,2021,16,21.67,-5.67,13
+Hockey,Los Angeles Kings,2021-03-14,2021,7,14.67,-7.67,13
+Hockey,Anaheim Ducks,2021-03-16,2021,31,16.6,14.4,11
+Hockey,Minnesota Wild,2021-03-18,2021,29,18.5,10.5,12
+Hockey,Minnesota Wild,2021-03-20,2021,24,21.75,2.25,12
+Hockey,Vegas Golden Knights,2021-03-25,2021,15,19.67,-4.67,12
+Hockey,Vegas Golden Knights,2021-03-27,2021,18,21.33,-3.33,12
+Hockey,Anaheim Ducks,2021-03-29,2021,16,14.67,1.33,11
+Hockey,Arizona Coyotes,2021-03-31,2021,12,17.33,-5.33,12
+Hockey,St. Louis Blues,2021-04-02,2021,30,23.5,6.5,18
+Hockey,St. Louis Blues,2021-04-03,2021,23,20.0,3.0,18
+Hockey,Arizona Coyotes,2021-04-12,2021,14,17.0,-3.0,12
+Hockey,Los Angeles Kings,2021-04-16,2021,21,25.75,-4.75,13
+Hockey,Los Angeles Kings,2021-04-18,2021,19,21.25,-2.25,13
+Hockey,San Jose Sharks,2021-04-30,2021,12,26.8,-14.8,11
+Hockey,San Jose Sharks,2021-05-01,2021,27,22.5,4.5,11
+Hockey,Los Angeles Kings,2021-05-12,2021,25,18.0,7.0,13
+Hockey,Los Angeles Kings,2021-05-13,2021,17,27.29,-10.29,13
+Hockey,St. Louis Blues,2021-05-17,2021,26,22.4,3.6,18
+Hockey,St. Louis Blues,2021-05-19,2021,18,19.0,-1.0,18
+Hockey,Vegas Golden Knights,2021-05-30,2021,29,22.0,7.0,12
+Hockey,Vegas Golden Knights,2021-06-02,2021,19,22.6,-3.6,12
+Hockey,Vegas Golden Knights,2021-06-08,2021,20,22.71,-2.71,12
+Hockey,Chicago Blackhawks,2021-10-13,2021,26,20.67,5.33,8
+Hockey,St. Louis Blues,2021-10-16,2021,22,22.2,-0.2,18
+Hockey,Vegas Golden Knights,2021-10-26,2021,23,18.5,4.5,12
+Hockey,Minnesota Wild,2021-10-30,2021,28,23.0,5.0,12
+Hockey,Columbus Blue Jackets,2021-11-03,2021,24,23.0,1.0,3
+Hockey,Vancouver Canucks,2021-11-11,2021,31,26.71,4.29,7
+Hockey,San Jose Sharks,2021-11-13,2021,21,26.0,-5.0,11
+Hockey,Ottawa Senators,2021-11-22,2021,28,22.2,5.8,4
+Hockey,Anaheim Ducks,2021-11-24,2021,23,20.6,2.4,11
+Hockey,Nashville Predators,2021-11-27,2021,20,21.75,-1.75,10
+Hockey,Detroit Red Wings,2021-12-10,2021,20,25.0,-5.0,4
+Hockey,Florida Panthers,2021-12-12,2021,22,14.75,7.25,5
+Hockey,New York Rangers,2021-12-14,2021,12,17.25,-5.25,5
+Hockey,Tampa Bay Lightning,2021-12-18,2021,19,22.6,-3.6,9
+Hockey,Dallas Stars,2021-12-29,2021,29,22.75,6.25,15
+Hockey,Anaheim Ducks,2022-01-02,2022,13,15.67,-2.67,11
+Hockey,Winnipeg Jets,2022-01-06,2022,18,32.0,-14.0,11
+Hockey,Toronto Maple Leafs,2022-01-08,2022,32,23.8,8.2,4
+Hockey,Seattle Kraken,2022-01-10,2022,25,14.2,10.8,10
+Hockey,Arizona Coyotes,2022-01-14,2022,16,24.6,-8.6,12
+Hockey,Minnesota Wild,2022-01-17,2022,21,14.2,6.8,12
+Hockey,Montreal Canadiens,2022-01-22,2022,25,22.5,2.5,5
+Hockey,Chicago Blackhawks,2022-01-24,2022,24,15.0,9.0,8
+Hockey,Boston Bruins,2022-01-26,2022,36,32.4,3.6,5
+Hockey,Buffalo Sabres,2022-01-30,2022,23,21.25,1.75,5
+Hockey,Arizona Coyotes,2022-02-01,2022,32,23.2,8.8,12
+Hockey,Tampa Bay Lightning,2022-02-10,2022,27,30.67,-3.67,9
+Hockey,Dallas Stars,2022-02-15,2022,26,23.0,3.0,15
+Hockey,Winnipeg Jets,2022-02-25,2022,19,29.0,-10.0,11
+Hockey,New York Islanders,2022-03-01,2022,21,17.5,3.5,5
+Hockey,Calgary Flames,2022-03-05,2022,26,23.75,2.25,6
+Hockey,Calgary Flames,2022-03-13,2022,25,23.4,1.6,6
+Hockey,Edmonton Oilers,2022-03-21,2022,18,15.17,2.83,8
+Hockey,Vancouver Canucks,2022-03-23,2022,22,24.5,-2.5,7
+Hockey,Philadelphia Flyers,2022-03-25,2022,25,28.4,-3.4,4
+Hockey,San Jose Sharks,2022-03-31,2022,24,23.5,0.5,11
+Hockey,Pittsburgh Penguins,2022-04-02,2022,27,23.75,3.25,4
+Hockey,Los Angeles Kings,2022-04-13,2022,17,22.14,-5.14,13
+Hockey,New Jersey Devils,2022-04-14,2022,22,23.0,-1.0,5
+Hockey,Carolina Hurricanes,2022-04-16,2022,17,22.17,-5.17,5
+Hockey,Washington Capitals,2022-04-18,2022,18,16.43,1.57,4
+Hockey,St. Louis Blues,2022-04-26,2022,24,17.6,6.4,18
+Hockey,Nashville Predators,2022-04-28,2022,24,30.0,-6.0,10
+Hockey,Nashville Predators,2022-05-03,2022,17,16.75,0.25,10
+Hockey,Nashville Predators,2022-05-05,2022,25,30.0,-5.0,10
+Hockey,St. Louis Blues,2022-05-17,2022,18,18.8,-0.8,18
+Hockey,St. Louis Blues,2022-05-19,2022,23,28.5,-5.5,18
+Hockey,St. Louis Blues,2022-05-25,2022,26,22.14,3.86,18
+Hockey,Edmonton Oilers,2022-05-31,2022,17,17.83,-0.83,8
+Hockey,Edmonton Oilers,2022-06-02,2022,16,26.5,-10.5,8
+Hockey,Tampa Bay Lightning,2022-06-15,2022,29,23.14,5.86,9
+Hockey,Tampa Bay Lightning,2022-06-18,2022,18,26.38,-8.38,9
+Hockey,Tampa Bay Lightning,2022-06-24,2022,20,22.25,-2.25,9
+Hockey,Chicago Blackhawks,2022-10-12,2022,30,19.17,10.83,8
+Hockey,Winnipeg Jets,2022-10-19,2022,19,18.6,0.4,11
+Hockey,Seattle Kraken,2022-10-21,2022,22,26.14,-4.14,10
+Hockey,Nashville Predators,2022-11-10,2022,22,17.88,4.12,10
+Hockey,Carolina Hurricanes,2022-11-12,2022,19,21.0,-2.0,5
+Hockey,St. Louis Blues,2022-11-14,2022,15,15.86,-0.86,18
+Hockey,Vancouver Canucks,2022-11-23,2022,25,17.0,8.0,7
+Hockey,Dallas Stars,2022-11-26,2022,18,17.5,0.5,15
+Hockey,Boston Bruins,2022-12-07,2022,21,21.0,0.0,5
+Hockey,New York Rangers,2022-12-09,2022,14,22.4,-8.4,5
+Hockey,Philadelphia Flyers,2022-12-13,2022,11,12.0,-1.0,4
+Hockey,Buffalo Sabres,2022-12-15,2022,15,15.33,-0.33,5
+Hockey,Nashville Predators,2022-12-17,2022,22,18.0,4.0,10
+Hockey,New York Islanders,2022-12-19,2022,27,15.0,12.0,5
+Hockey,Montreal Canadiens,2022-12-21,2022,17,21.5,-4.5,5
+Hockey,Los Angeles Kings,2022-12-29,2022,10,15.8,-5.8,13
+Hockey,Toronto Maple Leafs,2022-12-31,2022,23,19.0,4.0,4
+Hockey,Vegas Golden Knights,2023-01-02,2023,15,16.8,-1.8,12
+Hockey,Florida Panthers,2023-01-10,2023,24,13.0,11.0,5
+Hockey,Ottawa Senators,2023-01-14,2023,25,19.0,6.0,4
+Hockey,Detroit Red Wings,2023-01-16,2023,12,17.6,-5.6,4
+Hockey,Washington Capitals,2023-01-24,2023,15,12.0,3.0,4
+Hockey,Anaheim Ducks,2023-01-26,2023,23,20.0,3.0,11
+Hockey,St. Louis Blues,2023-01-28,2023,26,20.75,5.25,18
+Hockey,Tampa Bay Lightning,2023-02-14,2023,10,11.0,-1.0,9
+Hockey,Edmonton Oilers,2023-02-19,2023,17,17.5,-0.5,8
+Hockey,Calgary Flames,2023-02-25,2023,18,18.0,0.0,6
+Hockey,Vegas Golden Knights,2023-02-27,2023,14,16.0,-2.0,12
+Hockey,New Jersey Devils,2023-03-01,2023,20,15.75,4.25,5
+Hockey,Seattle Kraken,2023-03-05,2023,14,19.75,-5.75,10
+Hockey,San Jose Sharks,2023-03-07,2023,12,11.83,0.17,11
+Hockey,Los Angeles Kings,2023-03-09,2023,16,16.71,-0.71,13
+Hockey,Arizona Coyotes,2023-03-11,2023,29,19.6,9.4,12
+Hockey,Chicago Blackhawks,2023-03-20,2023,19,12.0,7.0,8
+Hockey,Pittsburgh Penguins,2023-03-22,2023,18,17.5,0.5,4
+Hockey,Arizona Coyotes,2023-03-24,2023,17,19.29,-2.29,12
+Hockey,Minnesota Wild,2023-03-29,2023,13,18.0,-5.0,12
+Hockey,Dallas Stars,2023-04-01,2023,16,19.4,-3.4,15
+Hockey,Edmonton Oilers,2023-04-11,2023,8,12.4,-4.4,8
+Hockey,Winnipeg Jets,2023-04-13,2023,23,18.17,4.83,11
+Hockey,Seattle Kraken,2023-04-18,2023,14,13.0,1.0,10
+Hockey,Seattle Kraken,2023-04-20,2023,20,18.8,1.2,10
+Hockey,Seattle Kraken,2023-04-26,2023,15,18.5,-3.5,10
+Hockey,Seattle Kraken,2023-04-30,2023,17,13.6,3.4,10
+Hockey,Chicago Blackhawks,2023-10-19,2023,16,21.86,-5.86,8
+Hockey,Carolina Hurricanes,2023-10-21,2023,20,16.5,3.5,5
+Hockey,St. Louis Blues,2023-11-01,2023,23,18.75,4.25,18
+Hockey,New Jersey Devils,2023-11-07,2023,16,13.2,2.8,5
+Hockey,Seattle Kraken,2023-11-09,2023,13,16.0,-3.0,10
+Hockey,St. Louis Blues,2023-11-11,2023,22,16.5,5.5,18
+Hockey,Anaheim Ducks,2023-11-15,2023,26,18.67,7.33,11
+Hockey,Vancouver Canucks,2023-11-22,2023,18,14.67,3.33,7
+Hockey,Calgary Flames,2023-11-25,2023,6,17.33,-11.33,6
+Hockey,Tampa Bay Lightning,2023-11-27,2023,13,17.33,-4.33,9
+Hockey,Anaheim Ducks,2023-12-05,2023,14,13.0,1.0,11
+Hockey,Winnipeg Jets,2023-12-07,2023,23,16.5,6.5,11
+Hockey,Philadelphia Flyers,2023-12-09,2023,14,18.33,-4.33,4
+Hockey,Calgary Flames,2023-12-11,2023,22,17.33,4.67,6
+Hockey,Buffalo Sabres,2023-12-13,2023,14,13.25,0.75,5
+Hockey,San Jose Sharks,2023-12-17,2023,19,15.0,4.0,11
+Hockey,Ottawa Senators,2023-12-21,2023,15,12.8,2.2,4
+Hockey,Arizona Coyotes,2023-12-23,2023,14,15.75,-1.75,12
+Hockey,San Jose Sharks,2023-12-31,2023,18,13.75,4.25,11
+Hockey,New York Islanders,2024-01-02,2024,12,9.0,3.0,5
+Hockey,Florida Panthers,2024-01-06,2024,13,12.75,0.25,5
+Hockey,Boston Bruins,2024-01-08,2024,7,13.67,-6.67,5
+Hockey,Vegas Golden Knights,2024-01-10,2024,16,13.5,2.5,12
+Hockey,Washington Capitals,2024-01-24,2024,11,14.83,-3.83,4
+Hockey,Los Angeles Kings,2024-01-26,2024,13,15.5,-2.5,13
+Hockey,Arizona Coyotes,2024-02-18,2024,16,14.57,1.43,12
+Hockey,Vancouver Canucks,2024-02-20,2024,17,12.67,4.33,7
+Hockey,Toronto Maple Leafs,2024-02-24,2024,14,13.5,0.5,4
+Hockey,Dallas Stars,2024-02-27,2024,8,13.2,-5.2,15
+Hockey,Chicago Blackhawks,2024-03-04,2024,18,11.33,6.67,8
+Hockey,Detroit Red Wings,2024-03-06,2024,19,12.0,7.0,4
+Hockey,Minnesota Wild,2024-03-08,2024,15,18.33,-3.33,12
+Hockey,Columbus Blue Jackets,2024-03-22,2024,5,19.5,-14.5,3
+Hockey,Pittsburgh Penguins,2024-03-24,2024,13,14.33,-1.33,4
+Hockey,Montreal Canadiens,2024-03-26,2024,12,11.0,1.0,5
+Hockey,New York Rangers,2024-03-28,2024,8,16.75,-8.75,5
+Hockey,Nashville Predators,2024-03-30,2024,18,17.25,0.75,10
+Hockey,Dallas Stars,2024-04-07,2024,11,17.0,-6.0,15
+Hockey,Minnesota Wild,2024-04-09,2024,14,10.67,3.33,12
+Hockey,Winnipeg Jets,2024-04-13,2024,7,17.0,-10.0,11
+Hockey,Edmonton Oilers,2024-04-18,2024,11,16.0,-5.0,8
+Hockey,Winnipeg Jets,2024-04-26,2024,16,18.33,-2.33,11
+Hockey,Winnipeg Jets,2024-04-28,2024,15,15.2,-0.2,11
+Hockey,Dallas Stars,2024-05-11,2024,20,16.8,3.2,15
+Hockey,Dallas Stars,2024-05-13,2024,13,15.6,-2.6,15
+Hockey,Dallas Stars,2024-05-17,2024,10,16.14,-6.14,15
+Hockey,Columbus Blue Jackets,2024-10-12,2024,22,23.4,-1.4,3
+Hockey,New York Islanders,2024-10-14,2024,18,17.6,0.4,5
+Hockey,Boston Bruins,2024-10-16,2024,26,22.0,4.0,5
+Hockey,Anaheim Ducks,2024-10-18,2024,27,20.33,6.67,11
+Hockey,Ottawa Senators,2024-10-27,2024,20,19.5,0.5,4
+Hockey,Chicago Blackhawks,2024-10-28,2024,13,18.5,-5.5,8
+Hockey,Tampa Bay Lightning,2024-10-30,2024,19,19.75,-0.75,9
+Hockey,Seattle Kraken,2024-11-05,2024,10,21.0,-11.0,10
+Hockey,Carolina Hurricanes,2024-11-09,2024,10,25.0,-15.0,5
+Hockey,Nashville Predators,2024-11-11,2024,14,15.33,-1.33,10
+Hockey,Los Angeles Kings,2024-11-13,2024,20,19.0,1.0,13
+Hockey,Washington Capitals,2024-11-15,2024,21,16.5,4.5,4
+Hockey,Vegas Golden Knights,2024-11-27,2024,14,15.2,-1.2,12
+Hockey,Edmonton Oilers,2024-11-30,2024,15,22.25,-7.25,8
+Hockey,Utah Hockey Club,2024-12-12,2024,20,15.29,4.71,1
+Hockey,Nashville Predators,2024-12-14,2024,30,22.8,7.2,10
+Hockey,Seattle Kraken,2024-12-22,2024,21,12.67,8.33,10
+Hockey,Winnipeg Jets,2024-12-31,2024,17,15.25,1.75,11
+Hockey,Buffalo Sabres,2025-01-02,2025,19,14.6,4.4,5
+Hockey,Montreal Canadiens,2025-01-04,2025,18,21.4,-3.4,5
+Hockey,Florida Panthers,2025-01-06,2025,12,11.2,0.8,5
+Hockey,New York Rangers,2025-01-14,2025,21,16.0,5.0,5
+Hockey,Edmonton Oilers,2025-01-16,2025,25,15.6,9.4,8
+Hockey,Dallas Stars,2025-01-18,2025,14,18.5,-4.5,15
+Hockey,Minnesota Wild,2025-01-20,2025,9,12.25,-3.25,12
+Hockey,Winnipeg Jets,2025-01-22,2025,22,16.0,6.0,11
+Hockey,St. Louis Blues,2025-01-31,2025,24,18.2,5.8,18
+Hockey,Philadelphia Flyers,2025-02-02,2025,16,16.29,-0.29,4
+Hockey,New Jersey Devils,2025-02-26,2025,19,17.67,1.33,5
+Hockey,Minnesota Wild,2025-02-28,2025,28,19.0,9.0,12
+Hockey,Pittsburgh Penguins,2025-03-04,2025,17,14.83,2.17,4
+Hockey,San Jose Sharks,2025-03-06,2025,18,15.6,2.4,11
+Hockey,Toronto Maple Leafs,2025-03-08,2025,12,18.4,-6.4,4
+Hockey,Chicago Blackhawks,2025-03-10,2025,7,12.4,-5.4,8
+Hockey,Dallas Stars,2025-03-16,2025,25,14.86,10.14,15
+Hockey,Detroit Red Wings,2025-03-25,2025,12,16.8,-4.8,4
+Hockey,Los Angeles Kings,2025-03-27,2025,9,17.5,-8.5,13
+Hockey,St. Louis Blues,2025-03-29,2025,24,20.25,3.75,18
+Hockey,Calgary Flames,2025-03-31,2025,11,13.4,-2.4,6
+Hockey,Vegas Golden Knights,2025-04-08,2025,17,16.6,0.4,12
+Hockey,Vancouver Canucks,2025-04-10,2025,31,16.33,14.67,7
+Hockey,Dallas Stars,2025-04-23,2025,18,20.67,-2.67,15
+Hockey,Dallas Stars,2025-04-26,2025,21,20.2,0.8,15
+Hockey,Dallas Stars,2025-05-01,2025,36,18.0,18.0,15
+Hockey,Utah Mammoth,2025-10-09,2025,24,23.33,0.67,2
+Hockey,Dallas Stars,2025-10-11,2025,21,21.6,-0.6,15
+Hockey,Boston Bruins,2025-10-18,2025,29,23.8,5.2,5
+Hockey,Carolina Hurricanes,2025-10-23,2025,23,26.5,-3.5,5
+Hockey,New Jersey Devils,2025-10-28,2025,13,17.5,-4.5,5
+Hockey,Tampa Bay Lightning,2025-11-04,2025,14,18.2,-4.2,9
+Hockey,Anaheim Ducks,2025-11-11,2025,14,15.2,-1.2,11
+Hockey,Buffalo Sabres,2025-11-13,2025,21,20.75,0.25,5
+Hockey,New York Islanders,2025-11-16,2025,13,16.2,-3.2,5
+Hockey,New York Rangers,2025-11-20,2025,25,15.33,9.67,5
+Hockey,San Jose Sharks,2025-11-26,2025,22,13.17,8.83,11
+Hockey,Montreal Canadiens,2025-11-29,2025,15,21.0,-6.0,5
+Hockey,Vancouver Canucks,2025-12-02,2025,9,13.4,-4.4,7
+Hockey,Florida Panthers,2025-12-11,2025,15,14.0,1.0,5
+Hockey,Nashville Predators,2025-12-13,2025,12,19.67,-7.67,10
+Hockey,Winnipeg Jets,2025-12-19,2025,20,16.25,3.75,11
+Hockey,Utah Mammoth,2025-12-23,2025,13,11.5,1.5,2
+Hockey,Los Angeles Kings,2025-12-29,2025,10,26.0,-16.0,13
+Hockey,St. Louis Blues,2025-12-31,2025,16,13.25,2.75,18
+Basketball,Phoenix Suns,2021-01-01,2021,15,15.67,-0.67,14
+Basketball,Minnesota Timberwolves,2021-01-05,2021,17,14.0,3.0,17
+Basketball,Dallas Mavericks,2021-01-07,2021,10,17.0,-7.0,10
+Basketball,Golden State Warriors,2021-01-14,2021,17,17.0,0.0,12
+Basketball,Utah Jazz,2021-01-17,2021,10,17.33,-7.33,11
+Basketball,Oklahoma City Thunder,2021-01-19,2021,22,15.5,6.5,13
+Basketball,Utah Jazz,2021-01-31,2021,18,15.8,2.2,11
+Basketball,Detroit Pistons,2021-02-01,2021,11,16.83,-5.83,6
+Basketball,Milwaukee Bucks,2021-02-08,2021,10,16.8,-6.8,5
+Basketball,Cleveland Cavaliers,2021-02-10,2021,16,18.6,-2.6,5
+Basketball,Oklahoma City Thunder,2021-02-12,2021,23,19.2,3.8,13
+Basketball,Los Angeles Lakers,2021-02-14,2021,11,14.8,-3.8,13
+Basketball,Portland Trail Blazers,2021-02-23,2021,20,15.0,5.0,12
+Basketball,Washington Wizards,2021-02-25,2021,15,20.33,-5.33,5
+Basketball,Dallas Mavericks,2021-03-13,2021,16,22.0,-6.0,10
+Basketball,Indiana Pacers,2021-03-15,2021,12,16.0,-4.0,6
+Basketball,Charlotte Hornets,2021-03-17,2021,31,21.0,10.0,5
+Basketball,Chicago Bulls,2021-03-19,2021,16,21.67,-5.67,6
+Basketball,New Orleans Pelicans,2021-03-21,2021,23,14.67,8.33,11
+Basketball,Atlanta Hawks,2021-03-28,2021,16,18.33,-2.33,5
+Basketball,Philadelphia 76ers,2021-03-30,2021,11,18.17,-7.17,5
+Basketball,Orlando Magic,2021-04-04,2021,20,19.33,0.67,6
+Basketball,Detroit Pistons,2021-04-06,2021,15,18.83,-3.83,6
+Basketball,San Antonio Spurs,2021-04-07,2021,16,17.0,-1.0,10
+Basketball,San Antonio Spurs,2021-04-09,2021,22,27.33,-5.33,10
+Basketball,Boston Celtics,2021-04-11,2021,21,22.0,-1.0,5
+Basketball,Miami Heat,2021-04-14,2021,13,17.0,-4.0,9
+Basketball,Memphis Grizzlies,2021-04-19,2021,14,17.0,-3.0,9
+Basketball,Houston Rockets,2021-04-24,2021,18,22.33,-4.33,10
+Basketball,Memphis Grizzlies,2021-04-26,2021,15,16.67,-1.67,9
+Basketball,New Orleans Pelicans,2021-04-28,2021,20,14.0,6.0,11
+Basketball,Toronto Raptors,2021-04-29,2021,18,22.86,-4.86,5
+Basketball,New York Knicks,2021-05-05,2021,14,14.0,0.0,5
+Basketball,Brooklyn Nets,2021-05-08,2021,16,24.6,-8.6,5
+Basketball,Portland Trail Blazers,2021-05-22,2021,19,26.6,-7.6,12
+Basketball,Portland Trail Blazers,2021-05-24,2021,22,22.67,-0.67,12
+Basketball,Portland Trail Blazers,2021-06-01,2021,21,20.86,0.14,12
+Basketball,Phoenix Suns,2021-06-11,2021,35,23.75,11.25,14
+Basketball,Phoenix Suns,2021-06-13,2021,37,23.43,13.57,14
+Basketball,San Antonio Spurs,2021-10-22,2021,37,26.2,10.8,10
+Basketball,Cleveland Cavaliers,2021-10-25,2021,24,18.33,5.67,5
+Basketball,Dallas Mavericks,2021-10-29,2021,30,26.0,4.0,10
+Basketball,Houston Rockets,2021-11-06,2021,18,23.25,-5.25,10
+Basketball,Miami Heat,2021-11-08,2021,21,20.67,0.33,9
+Basketball,Indiana Pacers,2021-11-10,2021,33,22.4,10.6,6
+Basketball,Atlanta Hawks,2021-11-12,2021,20,23.33,-3.33,5
+Basketball,Portland Trail Blazers,2021-11-14,2021,16,20.0,-4.0,12
+Basketball,Philadelphia 76ers,2021-11-18,2021,28,29.29,-1.29,5
+Basketball,Chicago Bulls,2021-11-19,2021,18,27.0,-9.0,6
+Basketball,Milwaukee Bucks,2021-11-26,2021,18,24.5,-6.5,5
+Basketball,Washington Wizards,2021-12-13,2021,23,18.67,4.33,5
+Basketball,Minnesota Timberwolves,2021-12-15,2021,27,23.0,4.0,17
+Basketball,Charlotte Hornets,2021-12-23,2021,14,29.2,-15.2,5
+Basketball,Golden State Warriors,2021-12-30,2021,25,33.2,-8.2,12
+Basketball,Utah Jazz,2022-01-05,2022,18,23.25,-5.25,11
+Basketball,Sacramento Kings,2022-01-07,2022,30,25.5,4.5,9
+Basketball,Portland Trail Blazers,2022-01-13,2022,29,34.0,-5.0,12
+Basketball,Los Angeles Lakers,2022-01-15,2022,17,21.0,-4.0,13
+Basketball,Utah Jazz,2022-01-16,2022,26,12.67,13.33,11
+Basketball,LA Clippers,2022-01-19,2022,37,29.4,7.6,12
+Basketball,Memphis Grizzlies,2022-01-21,2022,14,24.4,-10.4,9
+Basketball,Detroit Pistons,2022-01-23,2022,14,19.5,-5.5,6
+Basketball,New Orleans Pelicans,2022-02-04,2022,40,25.33,14.67,11
+Basketball,Brooklyn Nets,2022-02-06,2022,36,21.25,14.75,5
+Basketball,New York Knicks,2022-02-08,2022,21,22.8,-1.8,5
+Basketball,Orlando Magic,2022-02-14,2022,28,13.8,14.2,6
+Basketball,Sacramento Kings,2022-02-26,2022,28,24.4,3.6,9
+Basketball,Oklahoma City Thunder,2022-03-02,2022,27,29.0,-2.0,13
+Basketball,Houston Rockets,2022-03-04,2022,13,29.25,-16.25,10
+Basketball,New Orleans Pelicans,2022-03-06,2022,31,23.4,7.6,11
+Basketball,Golden State Warriors,2022-03-07,2022,18,13.5,4.5,12
+Basketball,Golden State Warriors,2022-03-10,2022,27,26.25,0.75,12
+Basketball,Toronto Raptors,2022-03-12,2022,31,26.25,4.75,5
+Basketball,Boston Celtics,2022-03-20,2022,24,22.8,1.2,5
+Basketball,LA Clippers,2022-03-22,2022,19,18.67,0.33,12
+Basketball,Phoenix Suns,2022-03-24,2022,19,22.33,-3.33,14
+Basketball,Oklahoma City Thunder,2022-03-26,2022,23,24.33,-1.33,13
+Basketball,Minnesota Timberwolves,2022-04-01,2022,33,28.5,4.5,17
+Basketball,San Antonio Spurs,2022-04-05,2022,16,19.2,-3.2,10
+Basketball,Memphis Grizzlies,2022-04-07,2022,24,19.0,5.0,9
+Basketball,Los Angeles Lakers,2022-04-10,2022,16,18.6,-2.6,13
+Basketball,Golden State Warriors,2022-04-21,2022,20,27.0,-7.0,12
+Basketball,Golden State Warriors,2022-04-24,2022,21,19.71,1.29,12
+Basketball,Oklahoma City Thunder,2022-10-22,2022,15,23.83,-8.83,13
+Basketball,Los Angeles Lakers,2022-10-26,2022,15,17.0,-2.0,13
+Basketball,Utah Jazz,2022-10-28,2022,23,23.14,-0.14,11
+Basketball,San Antonio Spurs,2022-11-05,2022,19,22.0,-3.0,10
+Basketball,New York Knicks,2022-11-16,2022,16,17.0,-1.0,5
+Basketball,Detroit Pistons,2022-11-22,2022,20,15.0,5.0,6
+Basketball,Houston Rockets,2022-11-28,2022,11,15.17,-4.17,10
+Basketball,Houston Rockets,2022-11-30,2022,19,17.0,2.0,10
+Basketball,Dallas Mavericks,2022-12-06,2022,23,12.2,10.8,10
+Basketball,Utah Jazz,2022-12-10,2022,16,18.0,-2.0,11
+Basketball,Washington Wizards,2022-12-14,2022,18,21.5,-3.5,5
+Basketball,Charlotte Hornets,2022-12-18,2022,12,15.5,-3.5,5
+Basketball,Memphis Grizzlies,2022-12-20,2022,16,12.0,4.0,9
+Basketball,Portland Trail Blazers,2022-12-23,2022,9,23.25,-14.25,12
+Basketball,Phoenix Suns,2022-12-25,2022,9,15.5,-6.5,14
+Basketball,Miami Heat,2022-12-30,2022,11,23.0,-12.0,9
+Basketball,Boston Celtics,2023-01-01,2023,32,17.5,14.5,5
+Basketball,LA Clippers,2023-01-05,2023,27,17.75,9.25,12
+Basketball,Cleveland Cavaliers,2023-01-06,2023,23,26.75,-3.75,5
+Basketball,Los Angeles Lakers,2023-01-09,2023,10,17.4,-7.4,13
+Basketball,Phoenix Suns,2023-01-11,2023,31,17.6,13.4,14
+Basketball,Orlando Magic,2023-01-15,2023,18,18.0,0.0,6
+Basketball,Portland Trail Blazers,2023-01-17,2023,21,13.0,8.0,12
+Basketball,Minnesota Timberwolves,2023-01-18,2023,21,17.6,3.4,17
+Basketball,Indiana Pacers,2023-01-20,2023,22,20.4,1.6,6
+Basketball,Oklahoma City Thunder,2023-01-22,2023,14,18.0,-4.0,13
+Basketball,New Orleans Pelicans,2023-01-31,2023,16,13.67,2.33,11
+Basketball,Golden State Warriors,2023-02-02,2023,8,18.67,-10.67,12
+Basketball,Atlanta Hawks,2023-02-04,2023,26,19.6,6.4,5
+Basketball,Minnesota Timberwolves,2023-02-07,2023,17,11.5,5.5,17
+Basketball,Dallas Mavericks,2023-02-15,2023,9,15.4,-6.4,10
+Basketball,LA Clippers,2023-02-26,2023,11,18.8,-7.8,12
+Basketball,Memphis Grizzlies,2023-03-03,2023,16,20.0,-4.0,9
+Basketball,Toronto Raptors,2023-03-06,2023,15,14.8,0.2,5
+Basketball,Chicago Bulls,2023-03-08,2023,17,16.75,0.25,6
+Basketball,Brooklyn Nets,2023-03-12,2023,16,20.67,-4.67,5
+Basketball,Milwaukee Bucks,2023-03-25,2023,12,19.4,-7.4,5
+Basketball,Philadelphia 76ers,2023-03-27,2023,17,12.8,4.2,5
+Basketball,New Orleans Pelicans,2023-03-30,2023,16,17.2,-1.2,11
+Basketball,Golden State Warriors,2023-04-02,2023,8,18.0,-10.0,12
+Basketball,Sacramento Kings,2023-04-09,2023,7,17.75,-10.75,9
+Basketball,Minnesota Timberwolves,2023-04-16,2023,21,16.6,4.4,17
+Basketball,Minnesota Timberwolves,2023-04-19,2023,17,17.0,0.0,17
+Basketball,Minnesota Timberwolves,2023-04-25,2023,19,11.25,7.75,17
+Basketball,Phoenix Suns,2023-04-29,2023,28,20.14,7.86,14
+Basketball,Phoenix Suns,2023-05-01,2023,22,13.38,8.62,14
+Basketball,Phoenix Suns,2023-05-09,2023,13,12.5,0.5,14
+Basketball,Los Angeles Lakers,2023-05-16,2023,12,12.4,-0.4,13
+Basketball,Los Angeles Lakers,2023-05-18,2023,14,17.5,-3.5,13
+Basketball,Miami Heat,2023-06-01,2023,28,17.29,10.71,9
+Basketball,Miami Heat,2023-06-04,2023,11,16.88,-5.88,9
+Basketball,Miami Heat,2023-06-12,2023,23,15.38,7.62,9
+Basketball,Los Angeles Lakers,2023-10-24,2023,6,13.5,-7.5,13
+Basketball,Utah Jazz,2023-10-30,2023,11,16.5,-5.5,11
+Basketball,Dallas Mavericks,2023-11-03,2023,16,21.38,-5.38,10
+Basketball,Chicago Bulls,2023-11-04,2023,19,17.6,1.4,6
+Basketball,New Orleans Pelicans,2023-11-06,2023,12,17.0,-5.0,11
+Basketball,Golden State Warriors,2023-11-08,2023,26,19.0,7.0,12
+Basketball,LA Clippers,2023-11-14,2023,20,13.8,6.2,12
+Basketball,San Antonio Spurs,2023-11-26,2023,19,14.75,4.25,10
+Basketball,Houston Rockets,2023-11-29,2023,14,12.67,1.33,10
+Basketball,Houston Rockets,2023-12-08,2023,14,18.83,-4.83,10
+Basketball,Brooklyn Nets,2023-12-14,2023,27,16.2,10.8,5
+Basketball,Oklahoma City Thunder,2023-12-16,2023,15,16.0,-1.0,13
+Basketball,Dallas Mavericks,2023-12-18,2023,20,15.33,4.67,10
+Basketball,Golden State Warriors,2023-12-25,2023,5,13.33,-8.33,12
+Basketball,Memphis Grizzlies,2023-12-28,2023,20,14.4,5.6,9
+Basketball,Oklahoma City Thunder,2023-12-29,2023,15,19.0,-4.0,13
+Basketball,Charlotte Hornets,2024-01-01,2024,16,13.33,2.67,5
+Basketball,Orlando Magic,2024-01-05,2024,11,16.67,-5.67,6
+Basketball,Detroit Pistons,2024-01-07,2024,21,12.0,9.0,6
+Basketball,New Orleans Pelicans,2024-01-12,2024,11,16.75,-5.75,11
+Basketball,Indiana Pacers,2024-01-14,2024,10,10.67,-0.67,6
+Basketball,Philadelphia 76ers,2024-01-27,2024,16,11.5,4.5,5
+Basketball,Milwaukee Bucks,2024-01-29,2024,11,11.67,-0.67,5
+Basketball,Portland Trail Blazers,2024-02-02,2024,26,17.6,8.4,12
+Basketball,Portland Trail Blazers,2024-02-04,2024,8,12.8,-4.8,12
+Basketball,Sacramento Kings,2024-02-14,2024,19,14.0,5.0,9
+Basketball,Washington Wizards,2024-02-22,2024,15,16.2,-1.2,5
+Basketball,Sacramento Kings,2024-02-28,2024,15,13.4,1.6,9
+Basketball,Miami Heat,2024-02-29,2024,11,16.25,-5.25,9
+Basketball,Phoenix Suns,2024-03-05,2024,15,13.25,1.75,14
+Basketball,Boston Celtics,2024-03-07,2024,16,13.5,2.5,5
+Basketball,Utah Jazz,2024-03-09,2024,9,14.2,-5.2,11
+Basketball,Toronto Raptors,2024-03-11,2024,14,9.67,4.33,5
+Basketball,New York Knicks,2024-03-21,2024,10,15.0,-5.0,5
+Basketball,Memphis Grizzlies,2024-03-25,2024,7,10.0,-3.0,9
+Basketball,Phoenix Suns,2024-03-27,2024,14,11.0,3.0,14
+Basketball,Minnesota Timberwolves,2024-03-29,2024,17,19.6,-2.6,17
+Basketball,Cleveland Cavaliers,2024-03-31,2024,23,14.0,9.0,5
+Basketball,San Antonio Spurs,2024-04-02,2024,10,10.2,-0.2,10
+Basketball,Atlanta Hawks,2024-04-06,2024,21,17.0,4.0,5
+Basketball,Minnesota Timberwolves,2024-04-10,2024,13,14.43,-1.43,17
+Basketball,Los Angeles Lakers,2024-04-20,2024,5,17.0,-12.0,13
+Basketball,Los Angeles Lakers,2024-04-22,2024,14,13.75,0.25,13
+Basketball,Los Angeles Lakers,2024-04-29,2024,26,13.6,12.4,13
+Basketball,Minnesota Timberwolves,2024-05-04,2024,24,17.25,6.75,17
+Basketball,Minnesota Timberwolves,2024-05-06,2024,24,13.8,10.2,17
+Basketball,Minnesota Timberwolves,2024-05-14,2024,18,12.88,5.12,17
+Basketball,Minnesota Timberwolves,2024-05-19,2024,20,18.29,1.71,17
+Basketball,Oklahoma City Thunder,2024-10-24,2024,28,19.38,8.62,13
+Basketball,LA Clippers,2024-10-26,2024,26,24.6,1.4,12
+Basketball,Utah Jazz,2024-11-02,2024,27,23.25,3.75,11
+Basketball,Toronto Raptors,2024-11-04,2024,11,17.0,-6.0,5
+Basketball,Oklahoma City Thunder,2024-11-06,2024,10,17.5,-7.5,13
+Basketball,Miami Heat,2024-11-08,2024,10,17.2,-7.2,9
+Basketball,Dallas Mavericks,2024-11-10,2024,10,15.2,-5.2,10
+Basketball,Dallas Mavericks,2024-11-22,2024,14,16.8,-2.8,10
+Basketball,New York Knicks,2024-11-25,2024,10,10.67,-0.67,5
+Basketball,Golden State Warriors,2024-12-03,2024,11,15.5,-4.5,12
+Basketball,LA Clippers,2024-12-13,2024,26,14.67,11.33,12
+Basketball,Phoenix Suns,2024-12-23,2024,8,11.75,-3.75,14
+Basketball,Cleveland Cavaliers,2024-12-27,2024,23,15.0,8.0,5
+Basketball,Detroit Pistons,2024-12-28,2024,26,20.75,5.25,6
+Basketball,Atlanta Hawks,2025-01-01,2025,16,15.8,0.2,5
+Basketball,San Antonio Spurs,2025-01-03,2025,26,15.75,10.25,10
+Basketball,Boston Celtics,2025-01-07,2025,19,15.8,3.2,5
+Basketball,LA Clippers,2025-01-08,2025,14,16.5,-2.5,12
+Basketball,Brooklyn Nets,2025-01-10,2025,33,19.0,14.0,5
+Basketball,Houston Rockets,2025-01-15,2025,18,14.0,4.0,10
+Basketball,Philadelphia 76ers,2025-01-21,2025,17,14.8,2.2,5
+Basketball,Sacramento Kings,2025-01-23,2025,13,15.75,-2.75,9
+Basketball,New Orleans Pelicans,2025-02-03,2025,17,12.8,4.2,11
+Basketball,New Orleans Pelicans,2025-02-05,2025,15,19.0,-4.0,11
+Basketball,Orlando Magic,2025-02-06,2025,14,18.25,-4.25,6
+Basketball,Portland Trail Blazers,2025-02-10,2025,19,12.8,6.2,12
+Basketball,Portland Trail Blazers,2025-02-12,2025,15,19.0,-4.0,12
+Basketball,Charlotte Hornets,2025-02-20,2025,10,16.4,-6.4,5
+Basketball,Los Angeles Lakers,2025-02-22,2025,18,17.5,0.5,13
+Basketball,Sacramento Kings,2025-03-05,2025,11,15.0,-4.0,9
+Basketball,Phoenix Suns,2025-03-07,2025,24,19.4,4.6,14
+Basketball,Minnesota Timberwolves,2025-03-12,2025,15,20.67,-5.67,17
+Basketball,Los Angeles Lakers,2025-03-14,2025,23,17.5,5.5,13
+Basketball,Washington Wizards,2025-03-15,2025,29,18.0,11.0,5
+Basketball,Chicago Bulls,2025-03-24,2025,15,11.8,3.2,6
+Basketball,Milwaukee Bucks,2025-03-26,2025,25,23.33,1.67,5
+Basketball,Utah Jazz,2025-03-28,2025,23,20.25,2.75,11
+Basketball,Minnesota Timberwolves,2025-04-01,2025,14,16.5,-2.5,17
+Basketball,San Antonio Spurs,2025-04-02,2025,20,20.75,-0.75,10
+Basketball,Indiana Pacers,2025-04-06,2025,12,16.86,-4.86,6
+Basketball,Memphis Grizzlies,2025-04-11,2025,21,22.0,-1.0,9
+Basketball,LA Clippers,2025-04-19,2025,20,18.2,1.8,12
+Basketball,LA Clippers,2025-04-21,2025,18,17.0,1.0,12
+Basketball,LA Clippers,2025-04-29,2025,18,17.67,0.33,12
+Basketball,LA Clippers,2025-05-03,2025,25,20.83,4.17,12
+Basketball,Oklahoma City Thunder,2025-05-09,2025,24,23.43,0.57,13
+Basketball,Oklahoma City Thunder,2025-05-11,2025,21,19.38,1.62,13
+Basketball,Oklahoma City Thunder,2025-05-15,2025,19,20.71,-1.71,13
+Basketball,Phoenix Suns,2025-10-25,2025,12,25.25,-13.25,14
+Basketball,New Orleans Pelicans,2025-10-29,2025,13,17.83,-4.83,11
+Basketball,Sacramento Kings,2025-11-03,2025,10,17.83,-7.83,9
+Basketball,Miami Heat,2025-11-05,2025,18,15.5,2.5,9
+Basketball,Golden State Warriors,2025-11-07,2025,22,20.43,1.57,12
+Basketball,Indiana Pacers,2025-11-08,2025,19,24.0,-5.0,6
+Basketball,Chicago Bulls,2025-11-17,2025,18,20.0,-2.0,6
+Basketball,Sacramento Kings,2025-11-22,2025,23,24.0,-1.0,9
+Basketball,San Antonio Spurs,2025-11-28,2025,31,17.83,13.17,10
+Basketball,Dallas Mavericks,2025-12-01,2025,18,20.33,-2.33,10
+Basketball,Houston Rockets,2025-12-15,2025,18,23.5,-5.5,10
+Basketball,Orlando Magic,2025-12-18,2025,19,14.0,5.0,6
+Basketball,Houston Rockets,2025-12-20,2025,23,14.0,9.0,10
+Basketball,Utah Jazz,2025-12-22,2025,14,23.5,-9.5,11
+Basketball,Minnesota Timberwolves,2025-12-25,2025,8,14.0,-6.0,17
